@@ -1,0 +1,11 @@
+__pycache__/
+/.pytest_cache/
+*.png
+*.zip
+*.tar.gz
+*.npz
+.coverage
+
+experiments/*/results/
+experiments/*/figures/
+experiments/*/tables/out/
